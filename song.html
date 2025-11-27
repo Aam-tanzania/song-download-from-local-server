@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Download — Jina Lake Emanueli</title>
+
+  <!-- Bootstrap 5 CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background: linear-gradient(135deg,#0f172a 0%, #0b1220 100%);
+      color: #e6eef8;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+    .card {
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(2,6,23,0.6);
+    }
+    .artist {
+      color: #cfe8ff;
+      font-weight: 600;
+    }
+    .meta {
+      color: #a8c6e8;
+      font-size: .95rem;
+    }
+  </style>
+</head>
+<body>
+
+  <main class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-8 col-lg-6">
+        <div class="card p-4">
+          <div class="d-flex align-items-center gap-3">
+            <div class="rounded bg-primary text-white d-flex align-items-center justify-content-center" style="width:84px;height:84px;font-size:18px;">
+              🎵
+            </div>
+            <div class="flex-grow-1">
+              <h2 class="mb-1">Jina Lake Emanueli</h2>
+              <div class="artist">by Fredy Shizya</div>
+              <div class="meta mt-2">High-quality audio — click Download to open the share page.</div>
+            </div>
+          </div>
+
+          <hr>
+
+          <div class="d-flex gap-2 flex-column flex-sm-row">
+            <!-- Replace href below with your permanent link when ready -->
+            <a id="downloadBtn" href="https://hkhdocagnl.loclx.io/index.php/s/2PEnTSx82G9qR4i/download?path=/Jina%20Lake%20Emanueli.mp3" 
+   target="_blank" rel="noopener" class="btn btn-lg btn-success w-100" download>
+   Download the song new
+</a>
+
+
+            <button id="previewBtn" class="btn btn-outline-light w-100" type="button">Preview</button>
+          </div>
+
+          <div id="alertWrap" class="mt-3" style="display:none;">
+            <div class="alert alert-info mb-0" role="alert">
+              The share page will open in a new tab. If you want a direct file link, use Nextcloud's "Direct download" URL or configure a permanent reserved domain.
+            </div>
+          </div>
+
+          <!-- Optional audio preview (commented out) -->
+          <!--
+          <audio controls class="w-100 mt-3">
+            <source src="DIRECT_AUDIO_FILE_URL_HERE.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+          </audio>
+          -->
+        </div>
+
+        <p class="text-center text-muted small mt-3">You can safely update the green button's link to your permanent domain when ready.</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Bootstrap JS and Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    const downloadBtn = document.getElement'ById('downloadBtn');
+    const previewBtn = document.getElementById('previewBtn');
+    const alertWrap = document.getElementById('alertWrap');
+
+    downloadBtn.addEventListener('click', () => {
+      // Show info alert briefly
+      alertWrap.style.display = 'block';
+      setTimeout(() => alertWrap.style.display = 'none', 6000);
+    });
+
+    previewBtn.addEventListener('click', () => {
+      // Open the same share page as a quick preview
+      window.open(downloadBtn.href, '_blank', 'noopener');
+    });
+  </script>
+</body>
+</html>
